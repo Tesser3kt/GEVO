@@ -769,7 +769,7 @@
 
 % Orange theorem number and optional black title with padding above and below
 \theoremstyle{DarkCyannum}
-\newtheorem{proposition}{Proposition}[chapter] % Propositions, the
+\newtheorem{proposition}{Tvrzení}[chapter] % Propositions, the
 % first argument is the theorem name, the second the theorem title
 % used before the number and the third optional argument is whether
 % to number under chapters (e.g. 2.1) or sections (e.g. 2.1.1)

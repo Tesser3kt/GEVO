@@ -1,18 +1,18 @@
 # Fdb version 4
-["biber main"] 1793732328.7224 "main.bcf" "main.bbl" "main" 1795716918.48564 2
-  "main.bcf" 1795716918.39859 108142 b3c3c4811df319db812e87c086572b4d "pdflatex"
+["biber main"] 1796659532.79284 "main.bcf" "main.bbl" "main" 1796662765.31395 2
+  "main.bcf" 1796662765.22164 108142 b3c3c4811df319db812e87c086572b4d "pdflatex"
   "sample.bib" 1793545974.29746 423 68b8f6cb50917872bb3a29f3e28dd3c7 ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["makeindex main.idx"] 1793732328.70133 "main.idx" "main.ind" "main" 1795716918.48556 0
-  "main.idx" 1795716916.78556 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex main.idx"] 1793732328.70133 "main.idx" "main.ind" "main" 1796662765.31385 0
+  "main.idx" 1796662763.52092 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "main.ilg"
   "main.ind"
   (rewritten before read)
-["pdflatex"] 1795716916.50229 "main.tex" "main.pdf" "main" 1795716918.48576 0
+["pdflatex"] 1796662763.23075 "main.tex" "main.pdf" "main" 1796662765.31409 0
   "/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc" 1775415801 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texmf-dist/fonts/enc/dvips/tex-gyre/q-ec.enc" 1775415801 2457 aaabbccba4df2a7f7371410ee4e075a3 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc" 1775415801 3124 3813fd4c981d99822890a2861b0d274c ""
@@ -293,10 +293,11 @@
   "/usr/share/texmf-dist/web2c/texmf.cnf" 1775415801 43569 fd570f2fa160877d211e859f687312ba ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1793732259 5423715 60424cb96042a418ce87442d216188b9 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1793732230 2381821 689894ee51d9bd43f46e79ac5ac71cf8 ""
-  "LegrandOrangeBook.cls" 1795695125.64888 41200 1b36dd1c2fa5e098a4795b404af2290e ""
+  "LegrandOrangeBook.cls" 1796661344.39697 41197 3aeed3287cf1d4f7ad84762b1fba2bf4 ""
   "ciselne_mnoziny.tex" 1795695125.64888 183 80e2eab617ccf51d6f1a08fdcf56b00a ""
-  "ciselne_mnoziny/cela_cisla.tex" 1795695125.64888 2158 55b0985b651cdbafa6764f0482338998 ""
-  "ciselne_mnoziny/cela_cisla/tridy_ekvivalence.tex" 1795716914.2825 7718 d83d478823461b90ef962c36616cc135 ""
+  "ciselne_mnoziny/cela_cisla.tex" 1796659525.31635 2279 bbc79852f2679d9229846a50a0b1ad10 ""
+  "ciselne_mnoziny/cela_cisla/konstrukce.tex" 1796662763.02757 5437 c6ec67fade1cd4ef30a7cd0c171d5571 ""
+  "ciselne_mnoziny/cela_cisla/tridy_ekvivalence.tex" 1796659489.60506 7718 d83d478823461b90ef962c36616cc135 ""
   "ciselne_mnoziny/prirozena_cisla.tex" 1793545974.23771 1209 3c1dec06d52f8952c93f1864aab7a107 ""
   "ciselne_mnoziny/prirozena_cisla/konstrukce.tex" 1795708678.01332 5085 f0ea4145992182b9895170eeafd4756b ""
   "ciselne_mnoziny/prirozena_cisla/operace.tex" 1794929769.28832 10374 e307bbb59844bd9b692514b6120aea23 ""
@@ -309,13 +310,13 @@
   "logicke_obvody/obvody.tex" 1793545974.27002 572 83798cfddd1a8eb77346f215ca7112c3 ""
   "logicke_obvody/obvody/brany.tex" 1793545974.2706 11777 c8189dc5c5b38d2b4e60a44d52ff514a ""
   "logicke_obvody/obvody/pocitani.tex" 1793545974.27064 8853 a7a8493388f3763374632abb99271567 ""
-  "main.aux" 1795716918.39359 45242 5e15cd1351b3454a8775bce21a9489f9 "pdflatex"
+  "main.aux" 1796662765.21733 46323 783205c1bd16a1c34056c2ab03984cb6 "pdflatex"
   "main.bbl" 0 -1 0 "biber main"
   "main.ind" 1793732328.72099 0 d41d8cd98f00b204e9800998ecf8427e "makeindex main.idx"
-  "main.ptc" 1795716918.39987 3112 baa2f836988a86eef4d5655e87e5abcf "pdflatex"
-  "main.run.xml" 1795716918.39987 2359 05fba433109c2efd4aa4493e7ddab37f "pdflatex"
+  "main.ptc" 1796662765.22376 3199 dca59c53e22af65d0702b843039af934 "pdflatex"
+  "main.run.xml" 1796662765.22376 2359 05fba433109c2efd4aa4493e7ddab37f "pdflatex"
   "main.tex" 1795695125.67788 5682 b3a28e0e887b27ef0e7a3f99263062f8 ""
-  "main.toc" 1795716918.39987 3022 a4eb47f35118042f76ae07adb0901e22 "pdflatex"
+  "main.toc" 1796662765.22376 3109 95960da926e41918a3b543d8fe136c52 "pdflatex"
   "mnoziny_logika.tex" 1793545974.29602 176 4b520f85d7396f707598bbc46ddf6ac3 ""
   "mnoziny_logika/logika.tex" 1793545974.29602 3246 ba1659c9a4e5e6f46f506d760d061b49 ""
   "mnoziny_logika/logika/teorie-modelu.tex" 1793545974.29743 4515 38c3c0d4b3c76f3302fefe70975c04df ""

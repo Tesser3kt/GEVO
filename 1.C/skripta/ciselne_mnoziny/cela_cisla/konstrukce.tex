@@ -1,0 +1,109 @@
+V úvodu do \hyperref[chap:cela-cisla]{této kapitoly} jsme uvedli, že celá čísla
+zde definujeme jako \uv{vzdálenosti} mezi čísly přirozenými. Nabízí se otázka, k
+čemu nám jsou při takové konstrukci právě \hyperref[def:trida-ekvivalence]{třídy
+ekvivalence}. Odpověď je nasnadě: přeci, přirozená čísla z různých dvojic mohou
+od sebe být stejně vzdálena. Vezměme kupříkladu páry čísel $(7, 5)$ a $(4, 2)$.
+Číslo $7$ je od čísla $5$ vzdáleno $2$ a stejně tak je číslo $4$ od čísla $2$.
+Mají-li celá čísla udávat vzdálenosti, pak musí být z jejich pohledu dvojice
+$(7, 5)$ totožná (či \emph{ekvivalentní}) dvojici $(4, 2)$.
+
+Tuto ideu formalisujeme. Jistým čtenářům mohl způsob, jímž zavádíme celá čísla,
+přijít poněkud povědomý. Totiž, vzdálenost mezi $7$ a $5$ jsme určili jako $2$ a
+třeba vzdálenost mezi $1$ a $5$ jako $-4$. Obvykleji řečeno, celé číslo
+udávající vzdálenosti mezi $7$ a $5$ získáme jako $7 - 5$ a číslo udávající
+vzdálenost mezi $1$ a $5$ jako $1 - 5$. Obecně, vzdálenost či rozdíl mezi dvěma
+přirozenými čísly $a, b \in \N$ je přesně $a - b$.
+
+Jeden by mohl být veden k myšlence, že celá čísla vyrobíme přes operaci
+\emph{rozdílu}. To však nedává žádný smysl! Celá čísla jsou nezbytná, aby nějaký
+rozdíl mohl sám vůbec existovat. Právě popsaná představa však může být užitečná
+pro pochopení následující konstrukce.
+
+Nejprve definujeme ekvivalenci na \textbf{dvojicích} přirozených čísel (tedy na
+$\N \times \N$), která ztotožní každé dvě dvojice \textbf{se stejným rozdílem}.
+Jak ale takovou ekvivalenci popsat bez přímého použití rozdílu? Uvažme dvojice
+$(a, b)$ a $(c, d)$. Chtěli bychom říci, že jsou ekvivalentní právě tehdy, když
+$a - b = c - d$. Operaci rozdílu však nesmíme použít, neboť jejím výsledkem
+nemusí být přirozené číslo. Naštěstí, upravit rovnici do tvaru, který nepoužívá
+rozdíl, je triviální. Stačí číslo $b$ přesunout na pravou stranu rovnice a číslo
+$d$ na levou. Tím dostaneme rovnost $a + d = b + c$ využívající pouze již
+definovanou \hyperref[def:scitani]{operaci sčítání}.
+
+\begin{definition}[Ekvivalence rozdílu]
+  \label{def:ekvivalence-rozdilu}
+  Ať $(a, b)$ a $(c, d)$ jsou dvojice přirozených čísel. Řekneme, že $(a, b)$ a
+  $(c, d)$ \emph{mají stejný rozdíl}, když
+  \begin{equation}
+    \label{eq:rozdil}
+    a + d = b + c.
+  \end{equation}
+\end{definition}
+
+\begin{proposition}[O rozdílu]
+  \label{prop:o-rozdilu}
+  Relace \uv{mít stejný rozdíl} z \myref{definice}{def:ekvivalence-rozdilu} je
+  \emph{ekvivalence} na $\N \times \N$.
+\end{proposition}
+\begin{proof}
+  Ověříme, že je zmíněná relace \emph{reflexivní}, \emph{symetrická} a
+  \emph{transitivní}.
+
+  Vlastnost reflexivity vyžaduje, aby platilo, že dvojice $(a, b)$ má stejný
+  rozdíl jako ona sama, tedy jako dvojice $(a, b)$. To plyne z
+  \emph{komutativity} sčítání, protože $a + b = b + a$ (tato rovnost vznikne z
+  rovnosti~\eqref{eq:rozdil}, když za $c$ dosadíme $a$ a za $d$ dosadíme $b$).
+
+  Vlastnost symetrie zase vyžaduje, aby z faktu, že $(a, b)$ má stejný rozdíl
+  jako $(c, d)$ plynulo, že $(c, d)$ má stejný rozdíl jako $(a, b)$. Když má
+  $(a, b)$ stejný rozdíl jako $(c, d)$, pak $a + d = b + c$. Naopak, má-li mít
+  $(c, d)$ stejný rozdíl jako $(a, b)$, pak musí platit rovnost $c + b = d + a$.
+  Ta plyne z té první opět díky komutativitě sčítání.
+
+  Konečně, transitivita znamená, že je-li $(a, b)$ ekvivalentní s $(c, d)$ a též
+  $(c, d)$ je ekvivalentní s $(e, f)$, pak je $(a, b)$ ekvivalentní s $(e, f)$.
+  Máme pročež k disposici dvě rovnosti:
+  \[
+    a + d = b + c \quad \text{a} \quad c + f = e + d.
+  \]
+  Musíme je nějak složit dohromady, abychom dostali rovnost $a + f = e + b$.
+  Začneme s rovností $a + d = b + c$. Přičteme k oběma stranám číslo $f$,
+  abychom dostali
+  \[
+    (a + d) + f = (b + c) + f.
+  \]
+  Díky \emph{asociativitě} sčítání upravíme tuto rovnost na
+  \[
+    (a + f) + d = b + (c + f).
+  \]
+  Víme, že $c + f = e + d$, takže dosadíme a dostaneme
+  \[
+    (a + f) + d = b + (e + d)
+  \]
+  a přepíšeme na
+  \[
+    (a + f) + d = (b + e) + d.
+  \]
+  Odtud plyne, že $a + f = b + e$ a z komutativity $a + f = e + b$, takže $(a,
+  b)$ je ekvivalentní $(e, f)$ a máme hotovo.
+\end{proof}
+
+Celá čísla nyní můžeme konečně definovat vlastně jako \uv{označení} pro rozdíl
+mezi všemi dvojicemi přirozených čísel, které
+\hyperref[def:ekvivalence-rozdilu]{mají stejný rozdíl}. Formálně jsou to tudíž
+třídy ekvivalence dvojic přirozených čísel. Rozdíl či vzdálenost všech dvojic
+uvnitř jedné třídy je stejný.
+
+\begin{definition}[Celá čísla]
+  \label{def:cela-cisla}
+  Množinu celých čísel $\Z$ definujeme jako množinu všech tříd dvojic
+  přirozených čísel majících stejný rozdíl. Formálně,
+  \[
+    \Z = \{[(a, b)]_{z} \mid a, b \in \N\},
+  \]
+  kde $z$ je právě \hyperref[def:ekvivalence-rozdilu]{ekvivalence rozdílu}.
+\end{definition}
+\begin{example}
+  Číslo $-3 \in \Z$ je označením pro třídu ekvivalence všech dvojic přirozených
+  čísel $(a, b)$, kde $a$ je o $3$ menší než $b$. Patří tam například dvojice
+  $(4, 7)$, $(0, 3)$ nebo $(111212111, 111212114)$.
+\end{example}
