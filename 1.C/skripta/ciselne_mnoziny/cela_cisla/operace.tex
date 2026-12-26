@@ -1,0 +1,170 @@
+V této sekci rozšíříme aritmetické operace \hyperref[def:scitani]{sčítání} a
+\hyperref[def:nasobeni]{násobení} na celá čísla. \hyperref[def:mocneni]{Mocnění}
+bude muset počkat na definici [TODO: odkaz na racionální čísla].
+
+Nejprve rozebereme, co vlastně míníme slovem \uv{rozšířit}. Totiž, celá čísla
+jsou třídy ekvivalence dvojic přirozených čísel a přirozená čísla sčítat již
+umíme. Není pročež třeba operace definovat znovu. Stačí vymyslet, jak správně
+sčítat a násobit právě tyto třídy ekvivalence.
+
+Nabízí se přímočará myšlenka, jak sčítat dvojice přirozených čísel: pro dvě
+dvojice $(a, b)$ a $(c, d)$ položit $(a, b) + (c, d) = (a + c, b + d)$. Lze
+takovou operaci použít i na celých třídách ekvivalence? Co se může pokazit? Inu,
+přejeme-li si sečíst dvě \emph{třídy ekvivalence}, ne pouze dvě dvojice, musíme
+se ujistit, že součet vyjde stejně (výsledkem bude stejná třída ekvivalence), ať
+už z obou sčítaných tříd vybereme libovolného representanta. Nedává smysl, aby
+\emph{jakákoli} operace na třídách ekvivalence dopadla jinak pro různé
+representanty. Abychom viděli přesně proč, rozmyslíme si jeden neformální
+příklad.
+
+Uvažme třídu ekvivalence všech gaučů: každý jeden kterýkoli gauč je representant
+této třídy ekvivalence. Na třídě ekvivalence všech gaučů zavedeme operaci
+\emph{spálení na prach}, která plamennou cestou promění gauč v prach. Říct, že
+operace \emph{spálení na prach} \uv{není závislá na volbě representanta},
+znamená pouze, že jakýkoli gauč lze spálit a výsledkem je prach. Ještě jinak
+řečeno, ať už náhodně zvolím kterýkoli gauč (kteréhokoli representanta třídy
+ekvivalence gaučů), shoří na prach. Nedávalo by dobrý smysl definovat operaci
+\emph{spálení na prach} na třídě gaučů, kdyby se jeden gauč spálením proměnil v
+prach a druhý v kroužek melancholických trpaslíků.
+
+Zpět k celým číslům: ukážeme, že způsob sčítání dvojic přirozených čísel popsaný
+výše funguje i na úrovni tříd ekvivalence.
+
+\begin{definition}[Sčítání celých čísel]
+  \label{def:scitani-celych-cisel}
+  Definujeme \emph{součet} celých čísel ${[(a, b)]_z, [(c, d)]_z \in
+  \Z}$ předpisem
+  \[
+    [(a, b)]_{z} + [(c, d)]_{z} = [(a + c, b + d)]_{z}.
+  \]
+  Fakt, že takto definovaný součet dává smysl, plyne z
+  \myref{lemmatu}{lem:scitani-celych-cisel}.
+\end{definition}
+\lessboxspace
+\begin{lemma}
+  \label{lem:scitani-celych-cisel}
+  \hyperref[def:scitani-celych-cisel]{Sčítání celých čísel} je dobře definovaná
+  operace. To znamená, že její výsledek není závislý na volbách representantů.
+\end{lemma}
+\begin{proof}
+  Zvolme dvě celá čísla $x, y \in \Z$ a pro obě z nich dvě dvojice přirozených
+  čísel, které je representují, třeba $(a_1, b_1)$ a $(a_2, b_2)$ pro $x$ a
+  $(c_1, d_1), (c_2, d_2)$ pro $y$. To znamená, že
+  \begin{align*}
+    x &= [(a_1, b_1)]_{z} = [(a_2, b_2)]_{z},\\
+    y &= [(c_1, d_1)]_z = [(c_2, d_2)]_z.
+  \end{align*}
+  Musíme ukázat, že součet $[(a_1, b_1)]_z + [(c_1, d_1)]_z$ dopadne stejně jako
+  $[(a_2, b_2)]_z + [(c_2, d_2)]_z$.
+
+  Protože $(a_1, b_1)$ a $(a_2, b_2)$ jsou ekvivalentní (podle
+  \hyperref[def:ekvivalence-rozdilu]{ekvivalence rozdílu}), víme, že
+  \begin{equation}
+    \label{eq:ekvivalence-1}
+    a_1 + b_2 = b_1 + a_2.
+  \end{equation}
+  Ze stejného důvodu víme, že
+  \begin{equation}
+    \label{eq:ekvivalence-2}
+    c_1 + d_2 = d_1 + c_2.
+  \end{equation}
+  Potřebujeme se ujistit, že $(a_1 + c_1, b_1 + d_1)$ je ekvivalentní dvojici
+  $(a_2 + c_2, b_2 + d_2)$, tedy, že
+  \[
+    (a_1 + c_1) + (b_2 + d_2) = (b_1 + d_1) + (a_2 + c_2).
+  \]
+  Díky \hyperref[def:scitani]{komutativitě a asociativitě sčítání} můžeme
+  rovnost výše přepsat na
+  \[
+    (a_1 + b_2) + (c_1 + d_2) = (b_1 + a_2) + (c_2 + d_1).
+  \]
+  Tato rovnost zřejmě platí, protože je jen součtem
+  rovnosti~\eqref{eq:ekvivalence-1} s rovností~\eqref{eq:ekvivalence-2}.
+\end{proof}
+
+\begin{example}
+  \label{exam:scitani-celych-cisel}
+  Uvažme dvě celá čísla $-2, 4 \in \Z$. Nejprve je representujme dvojicemi $(2,
+  4)$ a $(5, 1)$. Součtem těchto dvojic je dvojice
+  \[
+    (2, 4) + (5, 1) = (7, 5),
+  \]
+  která representuje celé číslo $2 \in \Z$. Stejně tak ale můžeme representovat
+  třídu $-2$ dvojicí $(4, 6)$ a třídu $4$ dvojicí $(8, 4)$. Součet těchto dvojic
+  je
+  \[
+    (4, 6) + (8, 4) = (12, 10),
+  \]
+  což je opět dvojice, která representuje $2$, ale \textbf{je rozdílná} od
+  dvojice $(7, 5)$. Přestože výsledkem součtu jsou různé dvojice, leží ve stejné
+  třídě \hyperref[def:ekvivalence-rozdilu]{ekvivalence rozdílu}, neboť $12 + 5 =
+  10 + 7$.
+\end{example}
+
+\begin{warning}
+  Pro \hyperref[def:scitani-celych-cisel]{sčítání celých čísel} používáme stejný
+  symbol $+$ jako pro \hyperref[def:scitani]{sčítání čísel přirozených}. Důvod
+  pro to je praktický i historický, ale uvědomme si, že \clr{se jedná o naprosto
+  rozdílné operace}. Operace $+$ na $\N$ je operace definovaná přes
+  \hyperref[def:naslednik]{následníka} a určená jistými pravidly. Oproti tomu,
+  $+$ na $\Z$ je právě tato operace $+$ na $\N$ rozšířená přesným způsobem na
+  nekonečné množiny dvojic přirozených čísel.
+\end{warning}
+
+Než rozšíříme i \hyperref[def:nasobeni]{operaci násobení} na celá čísla,
+definujeme \emph{odčítání}, či lépe řečeno \emph{opačné číslo}. Totiž, překlopit
+násobení do prostoru celých čísel je obtížnější než sčítání a opačné číslo
+pomáhá převést problém do čtenářům jistě více intuitivní roviny.
+
+\begin{definition}[Opačné číslo]
+  \label{def:opacne-cislo}
+  Pro $x \in \Z$ representované dvojicí $(a, b) \in \N \times \N$ definujeme
+  \emph{číslo k němu opačné} jako $-x \in \Z$, které je representováno dvojicí
+  $(b, a) \in \N \times \N$. Čistě symbolicky
+  \[
+    -[(a, b)]_z = [(b, a)]_z.
+  \]
+  Skutečnost, že definice \emph{opačného čísla} je nezávislá na volbě
+  representanta, je zřejmá (zkrátka jen obracíme pořadí čísel ve dvojici).
+\end{definition}
+\lessboxspace
+\begin{remark}
+  Je jednoduché si rozmyslet, že $-(-x) = x$, protože
+  \[
+    -(-[(a, b)]_z) = -[(b, a)]_z = [(a, b)]_z.
+  \]
+\end{remark}
+
+Možná jste někdy, pomnělí čtenáři, zaslechli pomůcku, že $-2$ je \uv{otočené}
+číslo $2$. Pokud ano, můžete plesat, že v naší konstrukci celých čísel je tato
+pomůcka skutečností: číslo $-2$ opravdu representují přesně ty samé dvojice jako
+číslo $2$, akorát \uv{otočené}. Číslo $-2 \in \Z$ vyjadřuje, že první z
+přirozených čísel ve dvojici je o $2$ \emph{menší}, zatímco $2 \in \Z$
+vyjadřuje, že je o $2$ \emph{větší}.
+
+Snad si pokládáte otázku, proč jsme místo \hyperref[def:opacne-cislo]{opačného
+čísla} nezavedli operaci \emph{odčítání}. Je to do jisté míry otázka vkusu:
+matematici neradi považujeme \emph{odčítání} za operaci, poněvadž \emph{není
+asociativní}, tj. neplatí třeba $(2 - 3) - 4 = 2 - (3 - 4)$. Zde se nabízí drzé:
+\uv{No a co?} Jako odpověď předložíme méně drzé a zároveň méně uvěřitelné
+tvrzení, že \emph{asociativita} je velmi přirozená vlastnost sdílená téměř všemi
+činnostmi, které obyčejně provádíme a kterým můžeme přezdít \emph{operace}. Jako
+jeden příklad za všechny uvažme \emph{smíchání} dvou ingrediencí při vaření jako
+operaci označenou $\uplus$. Představit si, že $\uplus$ není asociativní, je
+obtížné. Vskutku, při tvorbě těsta obvykle mícháme \emph{mouku}, \emph{vejce} a
+\emph{mléko}; fakt, že $\uplus$ \textbf{není} asociativní, znamená, že
+\[
+  (\text{mouka} \uplus \text{vejce}) \uplus \text{mléko} \neq \text{mouka}
+  \uplus (\text{vejce} \uplus \text{mléko}).
+\]
+Lidsky, když smícháme nejprve mouku s vejci a pak přidáme mléko, dostaneme po
+rozmíchání \textbf{jinou} věc, než když nejprve smícháme vejce s mlékem a pak
+přidáme mouku. To je divné... Asociativitu lze sobě představit jako vlastnost,
+že při procházení třemi cestami nezáleží na tom, které dvě po sobě jdoucí cesty
+považujeme za jednu. Například, při cestě z Prahy do Brna přes (v tomto pořadí)
+Střechov nad Sázavou a Jihlavu nesejde na tom, zda jedeme z Prahy do Jihlavy a
+pak z Jihlavy do Brna nebo z Prahy do Střechova a potom ze Střechova do Brna.
+
+Ve světle předchozího odstavce \textbf{nebudeme odčítání považovat za operaci}
+na celých číslech a výraz $x - y$ pro dvě celá čísla $x, y \in \Z$
+\textbf{budeme považovat za zkratku} pro $x + (-y)$.

@@ -66,7 +66,7 @@ definovanou \hyperref[def:scitani]{operaci sčítání}.
     a + d = b + c \quad \text{a} \quad c + f = e + d.
   \]
   Musíme je nějak složit dohromady, abychom dostali rovnost $a + f = e + b$.
-  Začneme s rovností $a + d = b + c$. Přičteme k oběma stranám číslo $f$,
+  Začneme s~rovností $a + d = b + c$. Přičteme k oběma stranám číslo $f$,
   abychom dostali
   \[
     (a + d) + f = (b + c) + f.
@@ -107,3 +107,90 @@ uvnitř jedné třídy je stejný.
   čísel $(a, b)$, kde $a$ je o $3$ menší než $b$. Patří tam například dvojice
   $(4, 7)$, $(0, 3)$ nebo $(111212111, 111212114)$.
 \end{example}
+
+\begin{figure}[ht]
+  \centering
+  \begin{tikzpicture}
+    \node at (-1.25, 0.75) {$\clc{\cdots}$};
+
+    \draw[thick] (-0.75, 2.5) -- (-0.75, -1);
+
+    % -2
+    \node at (0, 0) {$\clc{(3, 5)}$};
+    \node at (0, 0.75) {$\clc{(2, 4)}$};
+    \node at (0, 1.5) {$\clc{(1, 3)}$};
+    \node at (0, 2.25) {$\clc{(0, 2)}$};
+    \node at (0, -0.5) {\clc{$\vdots$}};
+
+    \node at (0, -1.5) {\Large\clc{$\mathbf{-2}$}};
+
+    \draw[thick] (0.75, 2.5) -- (0.75, -1);
+
+    % -1
+    \node at (1.5, 0) {$\clc{(3, 4)}$};
+    \node at (1.5, 0.75) {$\clc{(2, 3)}$};
+    \node at (1.5, 1.5) {$\clc{(1, 2)}$};
+    \node at (1.5, 2.25) {$\clc{(0, 1)}$};
+    \node at (1.5, -0.5) {\clc{$\vdots$}};
+
+    \node at (1.5, -1.5) {\Large\clc{$\mathbf{-1}$}};
+
+    \draw[thick] (2.25, 2.5) -- (2.25, -1);
+
+    % 0
+    \node at (3, 0) {$\clc{(3, 3)}$};
+    \node at (3, 0.75) {$\clc{(2, 2)}$};
+    \node at (3, 1.5) {$\clc{(1, 1)}$};
+    \node at (3, 2.25) {$\clc{(0, 0)}$};
+    \node at (3, -0.5) {\clc{$\vdots$}};
+
+    \node at (3, -1.5) {\Large\clc{$\mathbf{0}$}};
+
+    \draw[thick] (3.75, 2.5) -- (3.75, -1);
+
+    % 1
+    \node at (4.5, 0) {$\clc{(4, 3)}$};
+    \node at (4.5, 0.75) {$\clc{(3, 2)}$};
+    \node at (4.5, 1.5) {$\clc{(2, 1)}$};
+    \node at (4.5, 2.25) {$\clc{(1, 0)}$};
+    \node at (4.5, -0.5) {\clc{$\vdots$}};
+
+    \node at (4.5, -1.5) {\Large\clc{$\mathbf{1}$}};
+
+    \draw[thick] (5.25, 2.5) -- (5.25, -1);
+
+    % 2
+    \node at (6, 0) {$\clc{(5, 3)}$};
+    \node at (6, 0.75) {$\clc{(4, 2)}$};
+    \node at (6, 1.5) {$\clc{(3, 1)}$};
+    \node at (6, 2.25) {$\clc{(2, 0)}$};
+    \node at (6, -0.5) {\clc{$\vdots$}};
+
+    \node at (6, -1.5) {\Large\clc{$\mathbf{2}$}};
+
+    \draw[thick] (6.75, 2.5) -- (6.75, -1);
+    \node at (7.25, 0.75) {$\clc{\cdots}$};
+  \end{tikzpicture}
+
+  \caption{Visualisace celých čísel jako tříd ekvivalence dvojic čísel
+  přirozených.}
+  \label{fig:cela-cisla}
+\end{figure}
+
+\begin{warning}
+  V zájmu zachování tradice budeme \textbf{přirozené} číslo $2 \in \N$ značit
+  úplně stejně jako \textbf{celé} číslo $2 \in \Z$. \clr{Jedná se však o zcela
+  rozlišné množiny!}
+  \begin{itemize}
+    \item \textbf{přirozené} číslo $2 \in \N$ je zkrátka množina $\{0, \{0\}\}$
+      vyjadřuje \uv{počet};
+    \item \textbf{celé} číslo $2 \in \Z$ je nekonečná podmnožina $\N \times \N$
+      obsahující dvojice jako $(4, 2), (11, 9)$ atd. a vyjadřuje \uv{vzdálenost}
+      či \uv{rozdíl}.
+  \end{itemize}
+\end{warning}
+
+\begin{exercise}
+  Napište číslo $-9 \in \Z$ jako třídu ekvivalence dvojic přirozených čísel.
+  Z~této třídy ekvivalence vyberte aspoň tři různé representanty.
+\end{exercise}
