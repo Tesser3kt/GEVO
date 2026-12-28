@@ -1,18 +1,18 @@
 # Fdb version 4
-["biber main"] 1796659532.79284 "main.bcf" "main.bbl" "main" 1798312451.88057 2
-  "main.bcf" 1798312451.75616 108142 b3c3c4811df319db812e87c086572b4d "pdflatex"
+["biber main"] 1796659532.79284 "main.bcf" "main.bbl" "main" 1798466584.82743 2
+  "main.bcf" 1798466584.703 108142 b3c3c4811df319db812e87c086572b4d "pdflatex"
   "sample.bib" 1795943007.96221 423 68b8f6cb50917872bb3a29f3e28dd3c7 ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["makeindex main.idx"] 1793732328.70133 "main.idx" "main.ind" "main" 1798312451.88049 0
-  "main.idx" 1798312449.59764 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex main.idx"] 1793732328.70133 "main.idx" "main.ind" "main" 1798466584.82734 0
+  "main.idx" 1798466582.57993 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "main.ilg"
   "main.ind"
   (rewritten before read)
-["pdflatex"] 1798312449.24157 "main.tex" "main.pdf" "main" 1798312451.88074 0
+["pdflatex"] 1798466582.23524 "main.tex" "main.pdf" "main" 1798466584.82759 0
   "/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc" 1775415801 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texmf-dist/fonts/enc/dvips/tex-gyre/q-ec.enc" 1775415801 2457 aaabbccba4df2a7f7371410ee4e075a3 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc" 1775415801 3124 3813fd4c981d99822890a2861b0d274c ""
@@ -300,7 +300,7 @@
   "ciselne_mnoziny.tex" 1795943007.88245 183 80e2eab617ccf51d6f1a08fdcf56b00a ""
   "ciselne_mnoziny/cela_cisla.tex" 1798301462.27619 2426 438e907183f0e3aeb49826aba3d40e2a ""
   "ciselne_mnoziny/cela_cisla/konstrukce.tex" 1798308407.12703 8111 fdd9030b57ee0e9d2c4975e04929f9ac ""
-  "ciselne_mnoziny/cela_cisla/operace.tex" 1798312448.38605 8814 f4fb1699039e263a378e4c697f4ced4e ""
+  "ciselne_mnoziny/cela_cisla/operace.tex" 1798466581.33989 12515 896d77ca2744c9eb59d8359d236ff16f ""
   "ciselne_mnoziny/cela_cisla/tridy_ekvivalence.tex" 1795943007.88255 7718 d83d478823461b90ef962c36616cc135 ""
   "ciselne_mnoziny/prirozena_cisla.tex" 1795943007.88255 1209 3c1dec06d52f8952c93f1864aab7a107 ""
   "ciselne_mnoziny/prirozena_cisla/konstrukce.tex" 1795943007.88255 5085 f0ea4145992182b9895170eeafd4756b ""
@@ -314,13 +314,13 @@
   "logicke_obvody/obvody.tex" 1795943007.92342 572 83798cfddd1a8eb77346f215ca7112c3 ""
   "logicke_obvody/obvody/brany.tex" 1795943007.92488 11777 c8189dc5c5b38d2b4e60a44d52ff514a ""
   "logicke_obvody/obvody/pocitani.tex" 1795943007.92493 8853 a7a8493388f3763374632abb99271567 ""
-  "main.aux" 1798312451.74916 48498 4094b3e1581696939fe29bd140f50fe6 "pdflatex"
+  "main.aux" 1798466584.696 49149 328d1fb7bd2fd0a6b771543e9585d546 "pdflatex"
   "main.bbl" 0 -1 0 "biber main"
   "main.ind" 1795943007.92493 0 d41d8cd98f00b204e9800998ecf8427e "makeindex main.idx"
-  "main.ptc" 1798312451.75812 3301 aab7ced8b03ca1b0b567af38bf2472b6 "pdflatex"
-  "main.run.xml" 1798312451.75812 2359 05fba433109c2efd4aa4493e7ddab37f "pdflatex"
+  "main.ptc" 1798466584.70454 3301 aab7ced8b03ca1b0b567af38bf2472b6 "pdflatex"
+  "main.run.xml" 1798466584.70454 2359 05fba433109c2efd4aa4493e7ddab37f "pdflatex"
   "main.tex" 1795943007.96145 5682 b3a28e0e887b27ef0e7a3f99263062f8 ""
-  "main.toc" 1798312451.75812 3211 36e77cd5690275dc34b923493da9bed6 "pdflatex"
+  "main.toc" 1798466584.70454 3211 36e77cd5690275dc34b923493da9bed6 "pdflatex"
   "mnoziny_logika.tex" 1795943007.96145 176 4b520f85d7396f707598bbc46ddf6ac3 ""
   "mnoziny_logika/logika.tex" 1795943007.96145 3246 ba1659c9a4e5e6f46f506d760d061b49 ""
   "mnoziny_logika/logika/teorie-modelu.tex" 1795943007.96217 4515 38c3c0d4b3c76f3302fefe70975c04df ""

@@ -168,3 +168,87 @@ pak z Jihlavy do Brna nebo z Prahy do Střechova a potom ze Střechova do Brna.
 Ve světle předchozího odstavce \textbf{nebudeme odčítání považovat za operaci}
 na celých číslech a výraz $x - y$ pro dvě celá čísla $x, y \in \Z$
 \textbf{budeme považovat za zkratku} pro $x + (-y)$.
+
+\begin{exercise}
+  Vyberte dva různé representanty $(a_1, b_1)$ a $(a_2, b_2)$ čísla $4 \in \Z$ a
+  dva různé representanty $(c_1, d_1), (c_2, d_2)$ čísla $-1 \in \Z$. Přesvědčte
+  se, že součet $4 + (-1)$ dopadne stejně, ať už sečteme jakýkoli pár
+  representantů.
+\end{exercise}
+\lessboxspace
+\begin{exercise}
+  Použitím \emph{komutativity} sčítání přirozených čísel, ukažte, že i sčítání
+  \textbf{celých} čísel je komutativní, tj. $x + y = y + x$ pro všechna $x, y
+  \in \Z$.
+\end{exercise}
+
+Nyní definujeme \emph{násobení} na celých číslech. Velmi nám pomůže intuitivní
+představa, že na celé číslo $[(a, b)]_z$ se můžeme \textbf{neformálně} dívat
+jako na rozdíl $a - b$. Zdůrazňujeme slovo \uv{neformálně}, symbol $-$ nemá v
+přirozených číslech žádný význam. Co se stane, když vynásobíme dva rozdíly:
+\[
+  (a - b) \cdot (c - d) = a \cdot c - b \cdot c - a \cdot d + b \cdot d.
+\]
+Výraz napravo bychom rádi zapsali jako rozdíl dvou přirozených čísel, aby
+odpovídal nějaké jejich dvojici. Trocha snahy dá
+\[
+  a \cdot c - b \cdot c - a \cdot d + b \cdot d = (a \cdot c + b \cdot d) - (a
+  \cdot d + b \cdot c).
+\]
+Tudíž, součin rozdílů $a - b$ a $c - d$ je rozdíl $(a \cdot c + b \cdot d) - (a
+\cdot d + b \cdot c)$. Všimněme si, že $a \cdot c + b \cdot d$ i $a \cdot d +
+b \cdot c$ jsou přirozená čísla, neboť vznikla z přirozených čísel $a, b, c,
+d \in \N$ sčítáním a násobením. Výsledný rozdíl je pročež dobrým kandidátem pro
+definici násobení celých čísel.
+
+\begin{definition}[Násobení celých čísel]
+  \label{def:nasobeni-celych-cisel}
+  Součin celých čísel $[(a, b)]_z$ a $[(c, d)]_z$ definujeme předpisem
+  \[
+    [(a, b)]_z \cdot [(c, d)]_z = [(a \cdot c + b \cdot d, a \cdot d + b \cdot
+    c)]_z.
+  \]
+  Že takto definovaná operace nezávisí na volbě representantů je náplní
+  \myref{těžkého cvičení}{exer:nasobeni-celych-cisel}.
+\end{definition}
+\lessboxspace
+\begin{hardExercise}
+  \label{exer:nasobeni-celych-cisel}
+  Ukažte, že \hyperref[def:nasobeni-celych-cisel]{definice násobení} nezávisí na
+  volbě representantů. To znamená, že pokud je $(a_1, b_1)$ ekvivalentní (podle
+  \hyperref[def:ekvivalence-rozdilu]{ekvivalence rozdílu}) $(a_2, b_2)$ a $(c_1,
+  d_1)$ je ekvivalentní $(c_2, d_2)$, pak je i $(a_1 \cdot c_1 + b_1 \cdot d_1,
+  a_1 \cdot d_1 + b_1 \cdot c_1)$ ekvivalentní $(a_2 \cdot c_2 + b_2 \cdot d_2,
+  a_2 \cdot d_2 + b_2 \cdot c_2)$.
+\end{hardExercise}
+
+\begin{example}
+  \label{exam:nasobeni-celych-cisel}
+  Spočítáme $(-3) \cdot 5$. Za dvojici representující číslo $-3 \in \Z$ zvolíme
+  třeba $(2, 5)$ a za dvojici representující $5 \in \Z$ například $(6, 1)$.
+  Podle \hyperref[def:nasobeni-celych-cisel]{definice násobení} representuje
+  dvojice
+  \[
+    (2 \cdot 6 + 5 \cdot 1, 2 \cdot 1 + 5 \cdot 6)
+  \]
+  číslo $(-3) \cdot 5$. Opravdu,
+  \[
+    (2 \cdot 6 + 5 \cdot 1, 2 \cdot 1 + 5 \cdot 6) = (17, 32)
+  \]
+  takže $(-3) \cdot 5 = -15$.
+\end{example}
+
+\begin{example}
+  \label{exam:nasobeni-celych-cisel-2}
+  Ukážeme, že součin $(-2) \cdot (-3)$ vyjde $6$, i když výpočet provedeme s
+  různými representanty těchto dvou čísel. Pro $-2$ vyberme třeba
+  $(0, 2)$ a $(1,
+  3)$ a pro $-3$ třeba $(1, 4)$ a $(7, 10)$. Podle
+  \hyperref[def:nasobeni-celych-cisel]{definice násobení} spočítáme
+  \begin{align*}
+    [(0, 2)]_z \cdot [(1, 4)]_z &= [(0 \cdot 1 + 4 \cdot 2, 0 \cdot 4 + 2 \cdot
+    1)]_z = [(8, 2)]_z = -6,\\
+    [(1, 3)]_z \cdot [(7, 10)]_z &= [(1 \cdot 7 + 3 \cdot 10, 1 \cdot 10 + 3
+    \cdot 7)]_z = [(37, 31)]_z = -6.
+  \end{align*}
+\end{example}
