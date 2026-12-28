@@ -18,6 +18,8 @@
 
 // Set list properties
 #set list(indent: 12pt)
+#set enum(indent: 12pt)
+#show enum: set block(above: 6pt)
 
 #set text(lang: "cs")
 #set page(
@@ -89,19 +91,20 @@
       ab-fill: ab-fill,
       stroke: 1pt + black,
     )
-    content((-0.625, 1.5), text(size: 10pt)[a])
-    content((0.625, 1.5), text(size: 10pt)[b])
+    content((-1.5, 1), text(size: 10pt)[$a$])
+    content((1.5, 1), text(size: 10pt)[$b$])
   })
 ]
+
 
 // Empty three-set Venn for the student to shade, labelled a/b/c.
 #let venn3-empty() = align(center)[
   #cetz.canvas(length: 1.2cm, {
     import cetz.draw: *
     venn3(stroke: 1pt + black)
-    content((-1.2, 1.6), text(size: 11pt)[a])
-    content((1.2, 1.6), text(size: 11pt)[b])
-    content((0, -2.2), text(size: 11pt)[c])
+    content((-1.2, 1.6), text(size: 11pt)[$a$])
+    content((1.2, 1.6), text(size: 11pt)[$b$])
+    content((0, -2), text(size: 11pt)[$c$])
   })
 ]
 
@@ -138,7 +141,6 @@
 ]
 #v(12pt)
 
-// Otázka 1 -- uzavřená
 #block(width: 100%)[
   #points(5)
   Která z následujících vět je *výrok*? Vyberte *jednu* odpověď.
@@ -146,16 +148,16 @@
   #enum(numbering: "a)")[
     "Je dnes hezky?"
   ][
-    $x + 5 = 12$
+    "Bacha!"
   ][
     "Praha je hlavní město Česka."
   ][
     "Zavři okno!"
   ]
 ]
-#pagebreak()
 
-// Otázka 2 -- uzavřená (více operátorů)
+#v(1em)
+
 #block(width: 100%)[
   #points(5)
   Nechť $p$ je *pravdivý* výrok a $q$ je *lživý* výrok. Který z následujících
@@ -171,27 +173,26 @@
     $(p and q) or (not p)$
   ]
 ]
-#pagebreak()
 
-// Otázka 3 -- uzavřená (negace kvantifikovaného výroku)
+#v(1em)
+
 #block(width: 100%)[
   #points(5)
-  Jaká je *negace* výroku "Každý student v třídě má kalkulátor"? Vyberte *jednu*
+  Jaká je *negace* výroku "Každý student ve třídě má kalkulačku"? Vyberte *jednu*
   odpověď.
   #v(0.3cm)
   #enum(numbering: "a)")[
-    "Žádný student v třídě má kalkulátor."
+    "Žádný student ve třídě nemá kalkulačku."
   ][
-    "Existuje student v třídě, který nemá kalkulátor."
+    "Nějaký student ve třídě nemá kalkulačku."
   ][
-    "Každý student v třídě má kalkulátor."
+    "Každý student ve třídě má kalkulačku."
   ][
-    "Několik studentů v třídě nemá kalkulátor."
+    "Všichni studenti v třídě mají kalkulačku."
   ]
 ]
-#pagebreak()
+#v(1em)
 
-// Otázka 4 -- uzavřená (operace s množinami)
 #block(width: 100%)[
   #points(5)
   Mějme množiny $a = {1, 2, 3, 4, 5}$ a $b = {4, 5, 6, 7}$. Který z následujících
@@ -231,24 +232,24 @@
 #block(width: 100%)[
   #points(15)
   Napište *negaci* výroku $(p => q)$ použitím *pouze* operátorů $not$, $and$ a
-  $or$. Správnost *ověřete pravdivostní tabulkou*.
+  $or$. Správnost řešení *ověřte pravdivostní tabulkou*.
 ]
-#pagebreak()
+#v(1fr)
 
-// Otázka 7 -- otevřená (predikátová logika, malá písmena)
 #block(width: 100%)[
   #points(15)
-  Nechť $p(x)$ znamená "x zvládl test" a $q(x)$ znamená "x se učil na test".
-  Formalizujte výrok "Každý, kdo se učil, zvládl test" pomocí kvantifikátorů
-  $forall$ a $exists$. Poté zapíšete jeho *negaci* v symbolické podobě a slovy.
+  Nechť $p(x)$ znamená: "$x$ zvládne test," a $q(x)$ znamená: "$x$ se učí na
+  test." Formalisujte výrok: "Každý, kdo se učí, zvládne test," pomocí
+  kvantifikátorů $forall$ a $exists$. Poté zapište jeho *negaci* v symbolické
+  podobě a slovy.
 ]
-#pagebreak()
 
-// Otázka 8 -- otevřená (výpočet s množinami)
+#v(1fr)
+
 #block(width: 100%)[
   #points(15)
-  Mějme množiny $a = {1, 2, 3, 4}$, $b = {3, 4, 5}$ a $c = {4, 5, 6}$. Spočítejte
-  a stručně vysvětlete:
+  Mějme množiny $a = {1, 2, 3, 4}$, $b = {3, 4, 5}$ a $c = {4, 5, 6}$. Určete
+  množiny
   #list[
     $a inter b$,
   ][
@@ -256,25 +257,23 @@
   ][
     $(a inter b) without c$,
   ][
-    $c without (a inter b)$,
+    $c without (a inter b)$.
   ]
 ]
+#v(1fr)
 #pagebreak()
 
-// Otázka 9 -- otevřená (Vennův diagram tří množin)
 #block(width: 100%)[
   #points(15)
   Zakreslete do diagramu níže množinu $(a union b) inter c$.
   #v(0.5cm)
   #venn3-empty()
 ]
-#pagebreak()
 
-// Otázka 10 -- otevřená (slovní úloha s Vennovým diagramem)
 #block(width: 100%)[
   #points(15)
   Ve třídě je 30 studentů. 18 z nich hraje fotbal, 15 hraje basketbal a 6 hraje
-  oba sporty. Nakreslete Vennův diagram a určete:
+  oba sporty.
   #list[
     Kolik studentů nehraje žádný z těchto sportů?
   ][
