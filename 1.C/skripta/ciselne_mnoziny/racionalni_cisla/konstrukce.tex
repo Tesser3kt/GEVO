@@ -1,11 +1,71 @@
 Ani konstrukce racionálních čísel není základoškolské matematice tak vzdálena
 jako konstrukce \hyperref[def:cela-cisla]{čísel celých}. Totiž, tušíme, že
-čtenáři již jsou zvyklí pohlížet na zlomky jako na \uv{dvojice} celých čísel.
-Přeci, co jiného jsou výrazy jako $4 / 3$ či $-1 / 6$ než dvojice čísel!
+čtenáři již zvykli pohlížet na zlomky jako na \uv{dvojice} celých čísel. Přeci,
+co jiného jsou výrazy jako $4 / 3$ či $-1 / 6$ než dvojice čísel!
 
 Formálně budeme racionální čísla definovat jako třídy ekvivalence dvojic celých
 čísel stejně jako jsme celá čísla definovali jako třídy ekvivalence dvojic čísel
-přirozených. Ovšem, zeje zde jeden zásadní rozdíl: zatímco přenést operaci
-\hyperref[def:scitani]{sčítání} na celá čísla bylo přímočaré a
-\hyperref[def:nasobeni]{násobení} poněkud obtížné , přenést operaci násobení na
+přirozených. Ovšem, zeje tu jeden zásadní rozdíl: zatímco přenést operaci
+\hyperref[def:scitani]{sčítání} na celá čísla bylo přímočaré a přenést
+\hyperref[def:nasobeni]{násobení} poněkud obtížné, přenést operaci násobení na
 čísla \emph{racionální} bude triviální a naopak sčítání dá trochu práce.
+
+Začneme připomenutím \uv{selského} významu racionálních čísel. Zlomek $3 / 5$
+obvykle čteme jako \uv{tři pětiny}, avšak snad rozumnější je vyslovit jej jako
+\uv{tři z pěti}. Druhá výpověď soudíme lépe nese myšlenku, že z celku pěti věcí
+jsou relevantní pouze tři. Zde je důležité zastavit a pomnít, že ač každé
+racionální číslo \emph{representujeme} zlomkem, zlomky \textbf{nejsou totéž}, co
+racionální čísla. Zlomky $3 / 5$ a $6 / 10$ jsou rozdílné a vyjadřují různé
+situace: prvním z nich vybíráme tři věci z celku pěti věcí, zatímco druhým šest
+věcí z celku věcí desíti. Racionální číslo totiž není vyjádřením
+\emph{absolutního počtu} věcí na rozdíl od čísla přirozeného, nýbrž je způsobem
+jak měřit velikost jednoho čísla vůči druhému, velikost \emph{části} či
+\emph{podílu}, jenž jedno číslo zaujímá v druhém. Pročež, zlomky $3 / 5$ a $6 /
+10$ určují téže racionální čísla, protože $3$ zaujímá stejný podíl čísla $5$
+jako číslo $6$ podíl čísla $10$.
+
+Porovnejme význam čísel \hyperref[chap:prirozena-cisla]{přirozených},
+\hyperref[def:cela-cisla]{celých} a racionálních. Přirozená čísla vyjadřují
+počty jednotlivých věcí, předmětu, konceptů... Celá čísla vznikají jako potřeba
+vyjádřit přirozenou myšlenku \emph{absolutní vzdálenosti} mezi přirozenými
+čísly, vlastně je celé číslo odpovědí na otázku: \uv{\textbf{O kolik}
+  je první počet
+větší než druhý?} Proto je též sčítání celých čísel tak přirozené, jde totiž o
+sčítání vzdáleností. Naopak, jejich násobení je méně uchopitelné, jako je i
+násobení vzdáleností. Jistě si dovedeme představit součet rozměrů dvou předmětů:
+zkrátka je položíme vedle sebe. Dovedeme si však představit součin jejich
+rozměrů? Konečně, čísla racionální, jak jsme již předložili, nesou myšlenku
+\emph{relativní vzdálenosti} dvou přirozených čísel a odpovídají na otázku:
+\uv{Kolikrát je první počet větší než druhý?} Jak si brzy rozmyslíme, díky slovu
+\emph{kolikrát} je definovat součin racionálních čísel vcelku snadné a
+intuitivní. Ovšem, jejich součet výrazně méně tak.
+
+\begin{example}
+  \label{exam:cisla-intuice}
+  Předchozí odstavec podpoříme jedním příkladem. Výraz $9 - 3$, tedy
+  \emph{rozdíl} čísel $9$ a $3$ je roven $6$, což znamená, že $9$ věcí je přesně
+  \emph{o $6$ věcí více} než věci $3$. Oproti tomu, \emph{podíl} $9 : 3$ vychází
+  $3$, čímž rozumíme, že $9$ věcí je přesně \emph{$3$krát více věcí} než věci
+  $3$.
+\end{example}
+
+Nyní učiníme poslední krok k formálnímu zavedení racionálních čísel: budou jimi
+třídy ekvivalence dvojic celých čísel, kterým budeme říkat \emph{zlomky}. Dva
+zlomky si budou rovny, když budou \uv{vyjadřovat stejný podíl}. Co přesně to
+znamená? Podobně jako při tvorbě \hyperref[def:cela-cisla]{celých čísel} i zde
+narážíme na problém, že bychom rádi tvrdili, že zlomek $a / b$ představuje
+stejný podíl -- či má stejnou hodnotu -- jako zlomek $c / d$, když
+\begin{equation}
+  \label{eq:stejny-podil}
+  a : b = c : d.
+\end{equation}
+Ovšem, symbol $:$, opět, nemá v celých číslech žádný význam! Celá čísla nelze
+dělit, neboť výsledek nemusí být celý. Naštěstí, cesta ven je jednoduchá; celá
+čísla lze přeci násobit. Stačí rovnost~\eqref{eq:stejny-podil} upravit tak, aby
+využívala pouze násobení. To zařídíme tak, že číslo $d$ \uv{posuneme} nalevo a
+číslo $b$ napravo. Získáme rovnost
+\[
+  a \cdot d = c \cdot b,
+\]
+která je přesně tou rovností, která je formálně správná a říká, že zlomek $a /
+b$ má stejnou hodnotu jako $c / d$.
