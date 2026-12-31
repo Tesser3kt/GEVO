@@ -1,0 +1,81 @@
+Rozšíříme operace \hyperref[def:scitani]{sčítání} a
+\hyperref[def:nasobeni]{násobení} na racionální čísla. Jak jsme předeslali,
+rozšířit násobení půjde hladce, sčítání o něco méně.
+
+Abychom pochopili smysl vzorce pro součin dvou zlomků, rozmyslíme si jej nejprve
+intuitivně. Co znamená, že násobíme $3 / 5$ s $10 / 12$? Pomůže zřejmá
+skutečnost, že zlomek $3 / 5$ (jako i každý jiný) je roven $(3 / 5) \cdot 1$.
+Tedy, násobit zlomkem $3 / 5$ vlastně vyjadřuje tentýž akt, jako zlomek $3 / 5$
+samotný. Násobené číslo rozdělím na 5 kusů a z těchto 5 kusů ponechám 3. Nyní,
+co přesně znamená rozdělit $10 / 12$ na 5 kusů? Inu, $10 / 12$ překládáme do
+podoby \uv{10 věcí z 12}. Když každou z těchto 12 věcí rozdělíme na 5 kusů,
+získáme 60 věcí. Abychom zachovali původní hodnotu zlomku, musíme za jednu věc
+brát 5 jejích kusů, čili místo 10 věcí nyní brát 50 věcí z oněch 60. Ovšem,
+zlomek 3 / 5 ukládá z tohoto celku 50 věcí vybrat pouhých 30. Celkem, součin $(3
+/ 5) \cdot (10 / 12)$ říká, že vybíráme 30 věcí z~60.
+
+Takto podrobně popsán, zdá se násobení zlomků býti poněkud složitým. Ovšem,
+pohlédneme-li na věc z hlediska ryze výpočetního, představovalo rozdělení každé
+z 12 věcí na 5 kusů provést součin $5 \cdot 12$. Vybrat z každé z 12 věcí
+věcí 10, poté každou věc rozdělit na 5 kusů a z nich vybrat 3 je přeci jen
+součin $3 \cdot 10$. To vede k domněnce definovat násobení zlomků po složkách,
+tedy jako $(3 / 5) \cdot (10 / 12) = 3 \cdot 10 / 5 \cdot 12$. Vskutku, tato
+domněnka se ukazuje býti správnou.
+
+\begin{definition}[Násobení racionálních čísel]
+  \label{def:nasobeni-racionalnich-cisel}
+  Pro dvě racionální čísla $x / y, z / w \in \Q$ definujeme jejich \emph{součin}
+  předpisem
+  \[
+    \frac{x}{y} \cdot \frac{z}{w} = \frac{x \cdot z}{y \cdot w}.
+  \]
+  V \myref{lemmatu}{lem:o-nasobeni-racionalnich-cisel} dokazujeme, že takto
+  definovaný součin nezáleží na volbě representantů.
+\end{definition}
+\lessboxspace
+\begin{lemma}[O násobení racionálních čísel]
+  \label{lem:o-nasobeni-racionalnich-cisel}
+  \hyperref[def:nasobeni-racionalnich-cisel]{Násobení racionálních čísel} je
+  dobře definovaná operace ve smyslu, že nezáleží na volbě representantů.
+\end{lemma}
+\begin{proof}
+  Zvolme dvojice celých čísel $(x_1, y_1), (x_2, y_2)$ a $(z_1, w_1), (z_2,
+  w_2)$ takové, že
+  \[
+    \frac{x_1}{y_1} = \frac{x_2}{y_2} \quad \text{a} \quad \frac{z_1}{w_1} =
+    \frac{z_2}{w_2}.
+  \]
+  Musíme se přesvědčit, že
+  \[
+    \frac{x_1}{y_1} \cdot \frac{z_1}{w_1} = \frac{x_2}{y_2} \cdot
+    \frac{z_2}{w_2}.
+  \]
+  Podle \myref{definice}{def:nasobeni-racionalnich-cisel} spočteme
+  \[
+    \frac{x_1}{y_1} \cdot \frac{z_1}{w_1} = \frac{x_1 \cdot z_1}{y_1 \cdot w_1}
+    \quad \text{a taky} \quad \frac{x_2}{y_2} \cdot \frac{z_2}{w_2} = \frac{x_2
+    \cdot z_2}{y_2 \cdot w_2},
+  \]
+  což znamená, že chceme, aby platila rovnost
+  \begin{equation}
+    \label{eq:soucin-zlomku-dobre-def-1}
+    (x_1 \cdot z_1) \cdot (y_2 \cdot w_2) = (x_2 \cdot z_2) \cdot (y_1 \cdot
+    w_1).
+  \end{equation}
+  Protože $(x_1, y_1)$ je ekvivalentní $(x_2, y_2)$ a $(z_1, w_1)$ je
+  ekvivalentní
+  $(z_2, w_2)$, víme, že
+  \begin{equation}
+    \label{eq:soucin-zlomku-dobre-def-2}
+    x_1 \cdot y_2 = y_1 \cdot x_2 \quad \text{a} \quad z_1 \cdot w_2 = w_1 \cdot
+    z_2.
+  \end{equation}
+  Rovnost~\eqref{eq:soucin-zlomku-dobre-def-1} upravíme užitím komutativity a
+  asociativity násobení na
+  \[
+    (x_1 \cdot y_2) \cdot (z_1 \cdot w_2) = (y_1 \cdot x_2) \cdot (w_1 \cdot
+    z_2).
+  \]
+  Použitím rovností~\eqref{eq:soucin-zlomku-dobre-def-2} je ihned vidět, že tato
+  platí.
+\end{proof}

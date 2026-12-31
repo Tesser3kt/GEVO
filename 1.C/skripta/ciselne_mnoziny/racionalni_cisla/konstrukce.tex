@@ -50,14 +50,15 @@ intuitivní. Ovšem, jejich součet výrazně méně tak.
 \end{example}
 
 Nyní učiníme poslední krok k formálnímu zavedení racionálních čísel: budou jimi
-třídy ekvivalence dvojic celých čísel, kterým budeme říkat \emph{zlomky}. Dva
-zlomky si budou rovny, když budou \uv{vyjadřovat stejný podíl}. Co přesně to
+třídy ekvivalence dvojic celých čísel; těmto dvojicím budeme říkat
+\emph{zlomky}. Dvě racionální čísla representovaná různými zlomky si budou
+rovna, když tyto zlomky budou \uv{vyjadřovat stejný podíl}. Co přesně to
 znamená? Podobně jako při tvorbě \hyperref[def:cela-cisla]{celých čísel} i zde
-narážíme na problém, že bychom rádi tvrdili, že zlomek $a / b$ představuje
-stejný podíl -- či má stejnou hodnotu -- jako zlomek $c / d$, když
+narážíme na problém, že bychom rádi tvrdili, že zlomek $x / y$ představuje
+stejný podíl -- či má stejnou hodnotu -- jako zlomek $z / w$, když
 \begin{equation}
   \label{eq:stejny-podil}
-  a : b = c : d.
+  x : y = z : w.
 \end{equation}
 Ovšem, symbol $:$, opět, nemá v celých číslech žádný význam! Celá čísla nelze
 dělit, neboť výsledek nemusí být celý. Naštěstí, cesta ven je jednoduchá; celá
@@ -65,7 +66,54 @@ dělit, neboť výsledek nemusí být celý. Naštěstí, cesta ven je jednoduch
 využívala pouze násobení. To zařídíme tak, že číslo $d$ \uv{posuneme} nalevo a
 číslo $b$ napravo. Získáme rovnost
 \[
-  a \cdot d = c \cdot b,
+  x \cdot w = z \cdot y,
 \]
-která je přesně tou rovností, která je formálně správná a říká, že zlomek $a /
-b$ má stejnou hodnotu jako $c / d$.
+
+hodnotu jako $z / w$.
+
+\begin{definition}[Ekvivalence podílu]
+  \label{def:ekvivalence-podilu}
+  Na uspořádaných dvojicích celých čísel (tedy na $\Z \times \Z$) definujeme
+  ekvivalenci $q$ tak, že $(x, y)$ je ekvivalentní podle $q$ dvojici $(z, w)$,
+  když
+  \begin{equation}
+    \label{eq:ekvivalence-podilu}
+    x \cdot w = z \cdot y.
+  \end{equation}
+  Říkáme též, že $(x, y)$ \emph{má stejný podíl} jako $(z, w)$.
+\end{definition}
+\lessboxspace
+\begin{hardExercise}
+  Rozmyslete si, že \hyperref[def:ekvivalence-podilu]{ekvivalence podílu} $q$ je
+  opravdu \hyperref[def:relace-ekvivalence]{ekvivalence}, tedy, že je
+  \emph{reflexivní}, \emph{symetrická} a \emph{transitivní}.
+\end{hardExercise}
+\lessboxspace
+\begin{definition}[Racionální čísla]
+  \label{def:racionalni-cisla}
+  Definujeme množinu \emph{racionálních čísel} $\Q$ jako množinu všech tříd
+  ekvivalence $q$ z \myref{definice}{def:ekvivalence-podilu}. Pro $x, y \in \Z$
+  značíme třídu ekvivalence $[(x, y)]_q$ jako $x / y$. Množinu všech
+  racionálních čísel značíme $\Q$.
+\end{definition}
+\begin{example}
+  \label{exam:racionalni-cisla}
+  Ověříme, že zlomky $-3 / 2$ a $9 /\!-6$ representují totéž
+  \hyperref[def:racionalni-cisla]{racionální číslo}. To znamená, že dvojice
+  $(-3, 2)$ a $(9, -6)$ patří do stejné třídy ekvivalence $q$. Podle
+  \hyperref[def:ekvivalence-podilu]{definice této ekvivalence} je toto pravda
+  přesně ve chvíli, když
+  \[
+    (-3) \cdot (-6) = 9 \cdot 2,
+  \]
+  kterážto rovnost jistě platí.
+\end{example}
+\begin{remark}
+  Podle \hyperref[def:ekvivalence-podilu]{definice podílu} je například $3 / 0$
+  \textbf{zcela validní zlomek}. Má stejnou hodnotu jako zlomek $6 / 0$ nebo
+  $331222334 / 0$, protože
+  \[
+    3 \cdot 0 = 6 \cdot 0 \quad \text{a též} \quad 3 \cdot 0 =
+    331222334 \cdot 0.
+  \]
+\end{remark}
