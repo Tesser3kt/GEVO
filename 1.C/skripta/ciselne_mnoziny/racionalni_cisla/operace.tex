@@ -259,6 +259,10 @@ zkráceně zapsat násobením \emph{inversem}.
   Racionální číslo je vždy třídou ekvivalence dvojic celých čísel. Zápis $x$
   místo $x / 1$ pouze usnadňuje zápis, ale \textbf{nenese žádný formální
   význam}.
+
+  Podobně, každý zlomek tvaru $0 / x$ budeme zapisovat jako $0$, ačkoli, opět, s
+  celým ani přirozeným číslem $0$ \textbf{nemá} zlomek $0 / x$ jako množina nic
+  společného.
 \end{warning}
 \begin{remark}
   \hyperref[def:invers]{Invers} je tímtéž pro násobení jako je
@@ -518,3 +522,22 @@ již o stejných velikostech) sečteme dohromady ve zlomek $86 / 60$.
   \caption{Sčítání zlomků $\clr{2 / 5} + \clb{1 / 3}$.}
   \label{fig:scitani-zlomku}
 \end{figure}
+
+S \hyperref[def:scitani-racionalnich-cisel]{definicí sčítání} přichází na řadu
+též rozšířit pojem \hyperref[def:opacne-cislo]{opačného čísla} do racionálního
+světa. Tomuto musí leč předcházet krátké zamyšlení: není totiž na první pohled
+zřejmé, že zlomek $-x / y$ je stejná třída ekvivalence jako $x / -y$. Snadný
+výpočet tuto skutečnost však potvrdí. Podle
+\hyperref[def:ekvivalence-podilu]{definice podílu} platí $-x / y = x / -y$ právě
+tehdy, když
+\[
+  (-x) \cdot (-y) = x \cdot y,
+\]
+což je jistě pravda. Tento fakt zajišťuje validitu zápisu $-(x / y)$, tedy
+umístění znaménka $-$ před celý zlomek, nikoli před jeden z prvků dvojice.
+\begin{definition}[Opačný zlomek]
+  \label{def:opacny-zlomek}
+  Zlomkem \emph{opačným} ke zlomku $x / y \in \Q$ myslíme zlomek $-x / y$, nebo
+  $x / -y$ a značíme jej $- (x / y)$. Je triviální spočítat, že $x / y - (x / y)
+  = 0$.
+\end{definition}
