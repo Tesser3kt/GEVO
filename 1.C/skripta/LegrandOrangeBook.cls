@@ -1045,6 +1045,7 @@
 
 \usepackage{tikz} % Required for drawing custom shapes and
 \usepackage{circuitikz} % Logic circuits.
+\usepackage{tkz-euclide} % 2D drawings
 % positioning elements absolutely on the page
 \usetikzlibrary{shapes.geometric,arrows.meta,positioning,decorations.markings}
 \ctikzset{logic ports=ieee} % European gates.

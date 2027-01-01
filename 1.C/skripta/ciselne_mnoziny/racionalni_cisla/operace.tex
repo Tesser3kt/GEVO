@@ -14,13 +14,13 @@ brát 5 jejích kusů, čili místo 10 věcí nyní brát 50 věcí z oněch 60.
 zlomek 3 / 5 ukládá z tohoto celku 50 věcí vybrat pouhých 30. Celkem, součin $(3
 / 5) \cdot (10 / 12)$ říká, že vybíráme 30 věcí z~60.
 
-Takto podrobně popsán, zdá se násobení zlomků býti poněkud složitým. Ovšem,
-pohlédneme-li na věc z hlediska ryze výpočetního, představovalo rozdělení každé
-z 12 věcí na 5 kusů provést součin $5 \cdot 12$. Vybrat z každé z 12 věcí
-věcí 10, poté každou věc rozdělit na 5 kusů a z nich vybrat 3 je přeci jen
-součin $3 \cdot 10$. To vede k domněnce definovat násobení zlomků po složkách,
-tedy jako $(3 / 5) \cdot (10 / 12) = 3 \cdot 10 / 5 \cdot 12$. Vskutku, tato
-domněnka se ukazuje býti správnou.
+Takto podrobně popsáno, zdá se násobení zlomků býti poněkud složitým. Ovšem,
+pohlédne\-me-li na věc z hlediska ryze výpočetního, představovalo rozdělení
+každé z 12 věcí na 5 kusů provést součin $5 \cdot 12$. Vybrat z 12 věcí 10, poté
+každou věc rozdělit na 5 kusů a z~každého kusu vybrat 3 je přeci jen součin $3
+\cdot 10$. To vede k domněnce definovat násobení zlomků po složkách, tedy jako
+$(3 / 5) \cdot (10 / 12) = 3 \cdot 10 / 5 \cdot 12$. Vskutku, tato domněnka zdá
+se býti správnou.
 
 \begin{definition}[Násobení racionálních čísel]
   \label{def:nasobeni-racionalnich-cisel}
@@ -79,3 +79,442 @@ domněnka se ukazuje býti správnou.
   Použitím rovností~\eqref{eq:soucin-zlomku-dobre-def-2} je ihned vidět, že tato
   platí.
 \end{proof}
+
+\begin{example}
+  \label{exam:soucin-racionalnich-cisel}
+  Podle \hyperref[def:nasobeni-racionalnich-cisel]{definice násobení} spočteme
+  \[
+    \frac{3}{7} \cdot \frac{-2}{9} = \frac{3 \cdot (-2)}{7 \cdot 9} =
+    \frac{-6}{63}.
+  \]
+\end{example}
+
+\begin{figure}[ht]
+  \centering
+  \begin{tikzpicture}
+    \tkzDefPoint(0,0){A}
+    \tkzDefPoint(90:1.5){A1}
+    \tkzDefPoint(162:1.5){A2}
+    \tkzDefPoint(234:1.5){A3}
+    \tkzDefPoint(306:1.5){A4}
+    \tkzDefPoint(378:1.5){A5}
+
+    \tkzDefPoint(0:2){Z1}
+    \tkzDefPoint(0:4){Z2}
+
+    \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+
+    \tkzDrawSector[R with nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A2,A3)
+    \tkzDrawSector[R with nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A3,A4)
+    \tkzDrawSector[R with nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A4,A5)
+    \tkzDrawSector[R with nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A5,A1)
+    \tkzDrawCircle[thick](A,B)
+
+    \tkzLabelPoint[above left](A2){$\displaystyle \clr{\frac{4}{5}}$}
+    \tkzDrawSegment[thick,->](Z1,Z2)
+    \tkzLabelSegment(Z1,Z2){$\displaystyle \frac{3 \cdot 4}{3 \cdot 5}$}
+
+    \begin{scope}[xshift=6cm]
+      \tkzDefPoint(0,0){A}
+      \tkzDefPoint(90:1.5){A1}
+      \tkzDefPoint(114:1.5){A11}
+      \tkzDefPoint(138:1.5){A12}
+      \tkzDefPoint(162:1.5){A2}
+      \tkzDefPoint(186:1.5){A21}
+      \tkzDefPoint(210:1.5){A22}
+      \tkzDefPoint(234:1.5){A3}
+      \tkzDefPoint(258:1.5){A31}
+      \tkzDefPoint(282:1.5){A32}
+      \tkzDefPoint(306:1.5){A4}
+      \tkzDefPoint(330:1.5){A41}
+      \tkzDefPoint(354:1.5){A42}
+      \tkzDefPoint(378:1.5){A5}
+      \tkzDefPoint(402:1.5){A51}
+      \tkzDefPoint(426:1.5){A52}
+      \tkzDefPoint(0:2){Z1}
+      \tkzDefPoint(0:4){Z2}
+
+      \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A2,A21)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A21,A22)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A22,A3)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A3,A31)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A31,A32)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A32,A4)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A4,A41)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A41,A42)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A42,A5)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A5,A51)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A51,A52)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A52,A1)
+
+      \tkzDrawCircle[thick](A,B)
+
+      \tkzLabelPoint[above left](A2){$\displaystyle \clr{\frac{12}{15}}$}
+      \tkzDrawSegment[thick,->](Z1,Z2)
+      \tkzLabelSegment(Z1,Z2){$\displaystyle \clb{\frac{2}{3}} \cdot 12$}
+    \end{scope}
+    \begin{scope}[xshift=12cm]
+      \tkzDefPoint(0,0){A}
+      \tkzDefPoint(90:1.5){A1}
+      \tkzDefPoint(114:1.5){A11}
+      \tkzDefPoint(138:1.5){A12}
+      \tkzDefPoint(162:1.5){A2}
+      \tkzDefPoint(186:1.5){A21}
+      \tkzDefPoint(210:1.5){A22}
+      \tkzDefPoint(234:1.5){A3}
+      \tkzDefPoint(258:1.5){A31}
+      \tkzDefPoint(282:1.5){A32}
+      \tkzDefPoint(306:1.5){A4}
+      \tkzDefPoint(330:1.5){A41}
+      \tkzDefPoint(354:1.5){A42}
+      \tkzDefPoint(378:1.5){A5}
+      \tkzDefPoint(402:1.5){A51}
+      \tkzDefPoint(426:1.5){A52}
+
+      \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+
+      % \tkzDrawSegments[RoyalBlue,thick](A,A1 A,A2 A,A3 A,A4 A,A5)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A2,A21)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A21,A22)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A22,A3)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A3,A31)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A31,A32)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A32,A4)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A4,A41)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A41,A42)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A42,A5)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A5,A51)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A51,A52)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A52,A1)
+
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A31,A32)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A32,A4)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A4,A41)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A41,A42)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A42,A5)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A5,A51)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A51,A52)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!40,draw=FireBrick](A,1.5)(A52,A1)
+
+      \tkzDrawCircle[thick](A,B)
+
+      \tkzLabelPoint[above left](A2){$\displaystyle \frac{\clb{8}}{\clr{15}}$}
+    \end{scope}
+  \end{tikzpicture}
+
+  \caption{Násobení zlomků $2 / 3 \cdot 4 / 5$.}
+  \label{fig:nasobeni-zlomku}
+\end{figure}
+
+Teď když máme k disposici násobení zlomků, můžeme přistoupit k definici
+\emph{dělení}: nikoli jako \emph{operace}, ale pouze jako ke způsobu, jak
+zkráceně zapsat násobením \emph{inversem}.
+
+\begin{definition}[Invers]
+  \label{def:invers}
+  Pro racionální číslo $q \in \Q$ representované zlomkem $x / y$
+  definujeme jeho \emph{invers} $q^{-1}$ jako číslo
+  \[
+    q^{-1} = \frac{y}{x}.
+  \]
+\end{definition}
+\lessboxspace
+\begin{warning}
+  Zlomky tvaru $x / 1$, kde $x \in \Z$, budeme zapisovat zkráceně jako $x$.
+  \clr{Pozor!} To \textbf{neznamená}, že některá racionální čísla jsou celá!
+  Racionální číslo je vždy třídou ekvivalence dvojic celých čísel. Zápis $x$
+  místo $x / 1$ pouze usnadňuje zápis, ale \textbf{nenese žádný formální
+  význam}.
+\end{warning}
+\begin{remark}
+  \hyperref[def:invers]{Invers} je tímtéž pro násobení jako je
+  \hyperref[def:opacne-cislo]{opačné číslo} ke sčítání. Opačné číslo k $x \in
+  \Z$ je $-x$ a platí $x + (-x) = 0$. Invers k číslu $x / y \in \Q$
+  je $y / x$ a
+  platí
+  \[
+    \frac{x}{y} \cdot \frac{y}{x} = \frac{x \cdot y}{y \cdot x} =
+    \frac{1}{1} =
+    1.
+  \]
+  Tuto skutečnost též vyjadřujeme větou: \uv{$0$ je \emph{neutrální prvek}
+  vzhledem ke sčítání,} resp. \uv{$1$ je \emph{neutrální prvek} vzhledem k
+  násobení.}
+\end{remark}
+\begin{definition}[Dělení racionálních čísel]
+  \label{def:deleni-racionalnich-cisel}
+  Pro dvě racionální čísla $q, r \in \Q$ zavádíme výraz $q : r$ jako
+  alternativní zápis k operaci $q \cdot r^{-1}$. Slovně, dělení je totéž co
+  násobení inversem.
+\end{definition}
+
+Popis sčítání zlomků a potažmo racionálních čísel započneme opět jednoduchým
+pohledem na tuto operaci. Co znamená $3 / 5 + 10 / 12$ či co znamená sečíst 3
+kusy z 5 s 10 kusy z 12? Přesně to, co si pod touto operací mnoho lidí snad
+představí. Zkrátka rozdělíme předmět na 5 kusů, vybereme z nich 3, a poté tentýž
+předmět rozdělíme na kusů 12 a vybereme 10. Problém je zjistit, jak velkou část
+původního předmětu na konci této operace vlastně máme. Na stejný problém jsme
+ale přeci narazili už u \hyperref[def:nasobeni-racionalnich-cisel]{násobení}!
+Řešení bylo jednoduché: rozdělit jej nejprve na $12$ kusů a pak každý z těchto
+kusů rozdělit na $5$, tedy celkem na $12 \cdot 5 = 60$ kusů. Podobně jako u
+násobení, i zde je potřeba upravit počty vybraných kusů tak, aby odpovídaly
+původním hodnotám. Protože jsme každý z $12$ kusů rozdělili na dalších $5$, je
+podíl celku vyjádřený zlomkem $10 / 12$ nyní vyjádřen jako $50 / 60$ čili jako
+$5 \cdot 10 / 60$. Rovněž, místo původních 3 kusů z 5 nyní pro zachování hodnoty
+čísla vybíráme 36 kusů z~60, neboli $12 \cdot 3$ z 60. Nyní je již snadné sečíst
+počty kusů dohromady. Přeci, 50 kusů z~60 přidaných k 36 kusům z 60 je zkrátka
+86 kusů z 60, čili zlomek $86 / 60$.
+
+Před formální definicí shrneme, jak jsme se k výsledku operace $3 / 5 + 10 / 12$
+dostali. Hodnotu racionální čísla $3 / 5$ vyjádříme zlomkem $36 / 60$, čili
+každý z 5 kusů rozdělíme na 12. Vedle toho, hodnotu čísla $10 / 12$ vyjádříme
+zlomkem $50 / 60$, tj. každý z 12 kusů rozdělíme na 5. Konečně, počty kusů (teď
+již o stejných velikostech) sečteme dohromady ve zlomek $86 / 60$.
+
+\begin{definition}[Sčítání racionálních čísel]
+  \label{def:scitani-racionalnich-cisel}
+  \emph{Součet} dvou zlomků $x / y$ a $z / w$ definujeme vzorcem
+  \[
+    \frac{x}{y} + \frac{z}{w} = \frac{x \cdot w + z \cdot y}{y \cdot w}.
+  \]
+  V \myref{těžkém cvičení}{exer:scitani-racionalnich-cisel} můžete zkusit
+  ověřit, že je tato operace na racionálních číslech smysluplně definovaná.
+\end{definition}
+\lessboxspace
+\begin{hardExercise}
+  \label{exer:scitani-racionalnich-cisel}
+  Dokažte, že je \hyperref[def:scitani-racionalnich-cisel]{sčítání racionálních
+  čísel} dobře definováno, tj. nezáleží na tom, kterými zlomky sčítaná čísla
+  representujeme.
+\end{hardExercise}
+\begin{example}
+  \label{exam:scitani-racionalnich-cisel}
+  Spočteme součet $3 / 5 + 10 / 12$ podle vzorce z
+  \myref{definice}{def:scitani-racionalnich-cisel}. Máme
+  \[
+    \frac{3}{5} + \frac{10}{12} = \frac{3 \cdot 12 + 10 \cdot 5}{5 \cdot 12} =
+    \frac{36 + 50}{60} = \frac{86}{60}.
+  \]
+\end{example}
+\begin{figure}[ht]
+  \centering
+  \begin{tikzpicture}
+    \tkzDefPoint(0,0){A}
+    \tkzDefPoint(90:1.5){A1}
+    \tkzDefPoint(162:1.5){A2}
+    \tkzDefPoint(234:1.5){A3}
+    \tkzDefPoint(306:1.5){A4}
+    \tkzDefPoint(378:1.5){A5}
+
+    \tkzDefPoint(135:1.5){L}
+
+    \tkzDefPoint(270:1.75){Z1}
+    \tkzDefPoint(270:3.25){Z2}
+
+    \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+
+    \tkzDrawSector[R with nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A4,A5)
+    \tkzDrawSector[R with nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A5,A1)
+    \tkzDrawCircle[thick](A,B)
+
+    \tkzLabelPoint[above left](L){$\displaystyle \clr{\frac{2}{5}}$}
+    \tkzDrawSegment[thick,->](Z1,Z2)
+    \tkzLabelSegment[right](Z1,Z2){$\displaystyle \frac{\clb{3} \cdot
+    \clr{2}}{\clb{3} \cdot \clr{5}}$}
+
+    \begin{scope}[yshift=-5cm]
+      \tkzDefPoint(0,0){A}
+      \tkzDefPoint(90:1.5){A1}
+      \tkzDefPoint(114:1.5){A11}
+      \tkzDefPoint(138:1.5){A12}
+      \tkzDefPoint(162:1.5){A2}
+      \tkzDefPoint(186:1.5){A21}
+      \tkzDefPoint(210:1.5){A22}
+      \tkzDefPoint(234:1.5){A3}
+      \tkzDefPoint(258:1.5){A31}
+      \tkzDefPoint(282:1.5){A32}
+      \tkzDefPoint(306:1.5){A4}
+      \tkzDefPoint(330:1.5){A41}
+      \tkzDefPoint(354:1.5){A42}
+      \tkzDefPoint(378:1.5){A5}
+      \tkzDefPoint(402:1.5){A51}
+      \tkzDefPoint(426:1.5){A52}
+
+      \tkzDefPoint(300:2){Z1}
+      \tkzDefPoint(300:4){Z2}
+
+      \tkzDefPoint(135:1.5){L}
+
+      \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A4,A41)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A41,A42)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A42,A5)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A5,A51)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A51,A52)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A52,A1)
+
+      \tkzDrawCircle[thick](A,B)
+
+      \tkzLabelPoint[above left](L){$\displaystyle \clr{\frac{6}{15}}$}
+      \tkzDrawSegment[thick,->](Z1,Z2)
+      \tkzLabelSegment[below left](Z1,Z2){$\displaystyle +$}
+    \end{scope}
+    \begin{scope}[xshift=5cm]
+      \tkzDefPoint(0,0){A}
+      \tkzDefPoint(90:1.5){A1}
+      \tkzDefPoint(210:1.5){A2}
+      \tkzDefPoint(330:1.5){A3}
+
+      \tkzDefPoint(270:1.75){Z1}
+      \tkzDefPoint(270:3.25){Z2}
+
+      \tkzDefPoint(45:1.5){L}
+
+      \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A3,A1)
+
+      \tkzDrawCircle[thick](A,B)
+
+      \tkzLabelPoint[above right](L){$\displaystyle \clb{\frac{1}{3}}$}
+      \tkzDrawSegment[thick,->](Z1,Z2)
+      \tkzLabelSegment[left](Z1,Z2){$\displaystyle \frac{\clr{5} \cdot
+      \clb{1}}{\clr{5} \cdot \clb{3}}$}
+    \end{scope}
+    \begin{scope}[xshift=5cm,yshift=-5cm]
+      \tkzDefPoint(0,0){A}
+      \tkzDefPoint(90:1.5){A1}
+      \tkzDefPoint(114:1.5){A11}
+      \tkzDefPoint(138:1.5){A12}
+      \tkzDefPoint(162:1.5){A2}
+      \tkzDefPoint(186:1.5){A21}
+      \tkzDefPoint(210:1.5){A22}
+      \tkzDefPoint(234:1.5){A3}
+      \tkzDefPoint(258:1.5){A31}
+      \tkzDefPoint(282:1.5){A32}
+      \tkzDefPoint(306:1.5){A4}
+      \tkzDefPoint(330:1.5){A41}
+      \tkzDefPoint(354:1.5){A42}
+      \tkzDefPoint(378:1.5){A5}
+      \tkzDefPoint(402:1.5){A51}
+      \tkzDefPoint(426:1.5){A52}
+
+      \tkzDefPoint(240:2){Z1}
+      \tkzDefPoint(240:4){Z2}
+
+      \tkzDefPoint(45:1.5){L}
+
+      \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A41,A42)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A42,A5)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A5,A51)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A51,A52)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A52,A1)
+
+      \tkzDrawCircle[thick](A,B)
+
+      \tkzLabelPoint[above right](L){$\displaystyle \clb{\frac{5}{15}}$}
+      \tkzDrawSegment[thick,->](Z1,Z2)
+      \tkzLabelSegment[below right](Z1,Z2){$\displaystyle +$}
+    \end{scope}
+    \begin{scope}[xshift=2.5cm,yshift=-10.5cm]
+      \tkzDefPoint(0,0){A}
+      \tkzDefPoint(90:1.5){A1}
+      \tkzDefPoint(114:1.5){A11}
+      \tkzDefPoint(138:1.5){A12}
+      \tkzDefPoint(162:1.5){A2}
+      \tkzDefPoint(186:1.5){A21}
+      \tkzDefPoint(210:1.5){A22}
+      \tkzDefPoint(234:1.5){A3}
+      \tkzDefPoint(258:1.5){A31}
+      \tkzDefPoint(282:1.5){A32}
+      \tkzDefPoint(306:1.5){A4}
+      \tkzDefPoint(330:1.5){A41}
+      \tkzDefPoint(354:1.5){A42}
+      \tkzDefPoint(378:1.5){A5}
+      \tkzDefPoint(402:1.5){A51}
+      \tkzDefPoint(426:1.5){A52}
+
+      \tkzDefPoint(0:1.5){L}
+
+      \tkzDefCircle[R](A,1.5) \tkzGetPoint{B}
+
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A41,A42)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A42,A5)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A5,A51)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A51,A52)
+      \tkzDrawSector[R with
+      nodes,fill=RoyalBlue!20,draw=RoyalBlue](A,1.5)(A52,A1)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A4,A41)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A32,A4)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A31,A32)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A3,A31)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A22,A3)
+      \tkzDrawSector[R with
+      nodes,fill=FireBrick!20,draw=FireBrick](A,1.5)(A21,A22)
+
+      \tkzDrawCircle[thick](A,B)
+
+      \tkzLabelPoint[right](L){$\displaystyle \frac{11}{15}$}
+    \end{scope}
+  \end{tikzpicture}
+
+  \caption{Sčítání zlomků $\clr{2 / 5} + \clb{1 / 3}$.}
+  \label{fig:scitani-zlomku}
+\end{figure}
